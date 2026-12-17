@@ -1,0 +1,12 @@
+{
+  "name": "ats-job-search-examples",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Examples for searching company career-site jobs (Greenhouse, Lever, Ashby, Workable, Recruitee, Personio) with the Apify Actor hiringdata-io/ats-job-search.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "search": "node node/search_jobs.mjs"
+  }
+}
