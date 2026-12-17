@@ -14,6 +14,7 @@ One search covers all six applicant tracking systems. Filter by keyword, locatio
 | [`python/search_jobs.py`](python/search_jobs.py) | Python example using `apify-client` |
 | [`node/search_jobs.mjs`](node/search_jobs.mjs) | Node.js example using built-in `fetch` (Node 18+) |
 | [`python/export_csv.py`](python/export_csv.py) | Export results to CSV (from a saved JSON file or a new search) |
+| [`docs/tutorial.md`](docs/tutorial.md) | Full tutorial: search jobs across Greenhouse, Lever and Ashby career sites with one API |
 | [`docs/mcp.md`](docs/mcp.md) | Use the Actor as a tool from an AI agent via the Apify MCP server |
 | [`examples/`](examples/) | Real output from the runs shown below (JSON and CSV) |
 
